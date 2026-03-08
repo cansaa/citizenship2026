@@ -1,0 +1,2527 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "generatedAt": "2026-03-04T09:45:15.120702+00:00",
+    "source": {
+      "questionsPdf": "Questions_En.pdf",
+      "statesPdf": "states.pdf",
+      "spanish2020Pdf": "preguntas_ciudadania_2020_es.pdf"
+    }
+  },
+  "states": [
+    {
+      "state": "Alabama",
+      "senators": [
+        "Katie Boyd Britt",
+        "Tommy Tuberville"
+      ],
+      "capital": "Montgomery",
+      "governor": "Kay Ivey",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Birmingham",
+        "Mobile",
+        "Huntsville",
+        "Tuscaloosa",
+        "Auburn",
+        "Dothan",
+        "Decatur",
+        "Gadsden",
+        "Florence",
+        "Hoover"
+      ]
+    },
+    {
+      "state": "Alaska",
+      "senators": [
+        "Lisa Murkowski",
+        "Dan Sullivan"
+      ],
+      "capital": "Juneau",
+      "governor": "Mike Dunleavy",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Anchorage",
+        "Fairbanks",
+        "Sitka",
+        "Ketchikan",
+        "Wasilla",
+        "Palmer",
+        "Kodiak",
+        "Bethel",
+        "Nome",
+        "Utqiaġvik"
+      ]
+    },
+    {
+      "state": "Arizona",
+      "senators": [
+        "Ruben M. Gallego",
+        "Mark Kelly"
+      ],
+      "capital": "Phoenix",
+      "governor": "Katie Hobbs",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Tucson",
+        "Mesa",
+        "Chandler",
+        "Scottsdale",
+        "Glendale",
+        "Tempe",
+        "Peoria",
+        "Flagstaff",
+        "Yuma",
+        "Gilbert"
+      ]
+    },
+    {
+      "state": "Arkansas",
+      "senators": [
+        "John Boozman",
+        "Tom Cotton"
+      ],
+      "capital": "Little Rock",
+      "governor": "Sarah Huckabee Sanders",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Fayetteville",
+        "Fort Smith",
+        "Springdale",
+        "Jonesboro",
+        "Rogers",
+        "Conway",
+        "Pine Bluff",
+        "Bentonville",
+        "Hot Springs",
+        "Texarkana"
+      ]
+    },
+    {
+      "state": "California",
+      "senators": [
+        "Alex Padilla",
+        "Adam B. Schiff"
+      ],
+      "capital": "Sacramento",
+      "governor": "Gavin Newsom",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Los Angeles",
+        "San Diego",
+        "San Jose",
+        "San Francisco",
+        "Fresno",
+        "Oakland",
+        "Bakersfield",
+        "Anaheim",
+        "Santa Clara",
+        "Long Beach"
+      ]
+    },
+    {
+      "state": "Colorado",
+      "senators": [
+        "Michael F. Bennet",
+        "John W. Hickenlooper"
+      ],
+      "capital": "Denver",
+      "governor": "Jared Polis",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Colorado Springs",
+        "Aurora",
+        "Fort Collins",
+        "Lakewood",
+        "Boulder",
+        "Greeley",
+        "Pueblo",
+        "Loveland",
+        "Grand Junction",
+        "Westminster"
+      ]
+    },
+    {
+      "state": "Connecticut",
+      "senators": [
+        "Richard Blumenthal",
+        "Christopher Murphy"
+      ],
+      "capital": "Hartford",
+      "governor": "Ned Lamont",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Bridgeport",
+        "New Haven",
+        "Stamford",
+        "Waterbury",
+        "Norwalk",
+        "Danbury",
+        "Greenwich",
+        "Bristol",
+        "Meriden",
+        "New Britain"
+      ]
+    },
+    {
+      "state": "Delaware",
+      "senators": [
+        "Christopher A. Coons",
+        "Lisa Blunt Rochester"
+      ],
+      "capital": "Dover",
+      "governor": "Matt Meyer",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Wilmington",
+        "Newark",
+        "Middletown",
+        "Smyrna",
+        "Milford",
+        "Seaford",
+        "Georgetown",
+        "Rehoboth Beach",
+        "Lewes",
+        "Harrington"
+      ]
+    },
+    {
+      "state": "Florida",
+      "senators": [
+        "Rick Scott",
+        "Ashley Moody"
+      ],
+      "capital": "Tallahassee",
+      "governor": "Ron DeSantis",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Miami",
+        "Orlando",
+        "Tampa",
+        "Jacksonville",
+        "St. Petersburg",
+        "Fort Lauderdale",
+        "Gainesville",
+        "Sarasota",
+        "Pensacola",
+        "Naples"
+      ]
+    },
+    {
+      "state": "Georgia",
+      "senators": [
+        "Jon Ossoff",
+        "Raphael G. Warnock"
+      ],
+      "capital": "Atlanta",
+      "governor": "Brian Kemp",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Savannah",
+        "Augusta",
+        "Columbus",
+        "Macon",
+        "Athens",
+        "Roswell",
+        "Sandy Springs",
+        "Albany",
+        "Valdosta",
+        "Marietta"
+      ]
+    },
+    {
+      "state": "Hawaii",
+      "senators": [
+        "Mazie K. Hirono",
+        "Brian Schatz"
+      ],
+      "capital": "Honolulu",
+      "governor": "Josh Green",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Hilo",
+        "Kailua-Kona",
+        "Kahului",
+        "Lihue",
+        "Waimea",
+        "Kapaa",
+        "Lahaina",
+        "Wailuku",
+        "Kihei",
+        "Pearl City"
+      ]
+    },
+    {
+      "state": "Idaho",
+      "senators": [
+        "Mike Crapo",
+        "James E. Risch"
+      ],
+      "capital": "Boise",
+      "governor": "Brad Little",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Idaho Falls",
+        "Pocatello",
+        "Coeur d'Alene",
+        "Twin Falls",
+        "Lewiston",
+        "Meridian",
+        "Nampa",
+        "Caldwell",
+        "Rexburg",
+        "Moscow"
+      ]
+    },
+    {
+      "state": "Illinois",
+      "senators": [
+        "Tammy Duckworth",
+        "Richard J. Durbin"
+      ],
+      "capital": "Springfield",
+      "governor": "JB Pritzker",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Chicago",
+        "Aurora",
+        "Naperville",
+        "Joliet",
+        "Rockford",
+        "Elgin",
+        "Peoria",
+        "Champaign",
+        "Bloomington",
+        "Evanston"
+      ]
+    },
+    {
+      "state": "Indiana",
+      "senators": [
+        "Jim Banks",
+        "Todd Young"
+      ],
+      "capital": "Indianapolis",
+      "governor": "Mike Braun",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Fort Wayne",
+        "Evansville",
+        "South Bend",
+        "Carmel",
+        "Fishers",
+        "Bloomington",
+        "Hammond",
+        "Lafayette",
+        "Gary",
+        "Muncie"
+      ]
+    },
+    {
+      "state": "Iowa",
+      "senators": [
+        "Joni Ernst",
+        "Chuck Grassley"
+      ],
+      "capital": "Des Moines",
+      "governor": "Kim Reynolds",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Cedar Rapids",
+        "Davenport",
+        "Sioux City",
+        "Iowa City",
+        "Waterloo",
+        "Ames",
+        "Dubuque",
+        "Council Bluffs",
+        "Ankeny",
+        "Marshalltown"
+      ]
+    },
+    {
+      "state": "Kansas",
+      "senators": [
+        "Jerry Moran",
+        "Roger Marshall"
+      ],
+      "capital": "Topeka",
+      "governor": "Laura Kelly",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Wichita",
+        "Overland Park",
+        "Kansas City",
+        "Olathe",
+        "Lawrence",
+        "Manhattan",
+        "Salina",
+        "Hutchinson",
+        "Leavenworth",
+        "Garden City"
+      ]
+    },
+    {
+      "state": "Kentucky",
+      "senators": [
+        "Mitch McConnell",
+        "Rand Paul"
+      ],
+      "capital": "Frankfort",
+      "governor": "Andy Beshear",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Louisville",
+        "Lexington",
+        "Bowling Green",
+        "Owensboro",
+        "Covington",
+        "Richmond",
+        "Georgetown",
+        "Florence",
+        "Paducah",
+        "Elizabethtown"
+      ]
+    },
+    {
+      "state": "Louisiana",
+      "senators": [
+        "Bill Cassidy",
+        "John Kennedy"
+      ],
+      "capital": "Baton Rouge",
+      "governor": "Jeff Landry",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "New Orleans",
+        "Shreveport",
+        "Lafayette",
+        "Lake Charles",
+        "Bossier City",
+        "Monroe",
+        "Alexandria",
+        "Houma",
+        "Kenner",
+        "Gonzales"
+      ]
+    },
+    {
+      "state": "Maine",
+      "senators": [
+        "Susan M. Collins",
+        "Angus S. King Jr."
+      ],
+      "capital": "Augusta",
+      "governor": "Janet Mills",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Portland",
+        "Bangor",
+        "Lewiston",
+        "Auburn",
+        "Biddeford",
+        "Brunswick",
+        "Saco",
+        "Sanford",
+        "Waterville",
+        "Rockland"
+      ]
+    },
+    {
+      "state": "Maryland",
+      "senators": [
+        "Chris Van Hollen",
+        "Angela D. Alsobrooks"
+      ],
+      "capital": "Annapolis",
+      "governor": "Wes Moore",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Baltimore",
+        "Frederick",
+        "Rockville",
+        "Gaithersburg",
+        "Bowie",
+        "Hagerstown",
+        "Columbia",
+        "Silver Spring",
+        "Cumberland",
+        "Ocean City"
+      ]
+    },
+    {
+      "state": "Massachusetts",
+      "senators": [
+        "Edward J. Markey",
+        "Elizabeth Warren"
+      ],
+      "capital": "Boston",
+      "governor": "Maura Healey",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Worcester",
+        "Springfield",
+        "Cambridge",
+        "Lowell",
+        "Brockton",
+        "New Bedford",
+        "Quincy",
+        "Lynn",
+        "Fall River",
+        "Framingham"
+      ]
+    },
+    {
+      "state": "Michigan",
+      "senators": [
+        "Gary C. Peters",
+        "Elissa B. Slotkin"
+      ],
+      "capital": "Lansing",
+      "governor": "Gretchen Whitmer",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Detroit",
+        "Grand Rapids",
+        "Ann Arbor",
+        "Flint",
+        "Kalamazoo",
+        "Saginaw",
+        "Dearborn",
+        "Sterling Heights",
+        "Warren",
+        "Traverse City"
+      ]
+    },
+    {
+      "state": "Minnesota",
+      "senators": [
+        "Amy Klobuchar",
+        "Tina Smith"
+      ],
+      "capital": "Saint Paul",
+      "governor": "Tim Walz",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Minneapolis",
+        "Duluth",
+        "Rochester",
+        "Bloomington",
+        "St. Cloud",
+        "Moorhead",
+        "Mankato",
+        "Eagan",
+        "Eden Prairie",
+        "Plymouth"
+      ]
+    },
+    {
+      "state": "Mississippi",
+      "senators": [
+        "Cindy Hyde-Smith",
+        "Roger F. Wicker"
+      ],
+      "capital": "Jackson",
+      "governor": "Tate Reeves",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Gulfport",
+        "Biloxi",
+        "Hattiesburg",
+        "Southaven",
+        "Tupelo",
+        "Meridian",
+        "Oxford",
+        "Greenville",
+        "Starkville",
+        "Vicksburg"
+      ]
+    },
+    {
+      "state": "Missouri",
+      "senators": [
+        "Josh Hawley",
+        "Eric Schmitt"
+      ],
+      "capital": "Jefferson City",
+      "governor": "Mike Kehoe",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Kansas City",
+        "St. Louis",
+        "Springfield",
+        "Columbia",
+        "Independence",
+        "Lee's Summit",
+        "St. Joseph",
+        "Joplin",
+        "Cape Girardeau",
+        "Branson"
+      ]
+    },
+    {
+      "state": "Montana",
+      "senators": [
+        "Steve Daines",
+        "Tim Sheehy"
+      ],
+      "capital": "Helena",
+      "governor": "Greg Gianforte",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Billings",
+        "Missoula",
+        "Great Falls",
+        "Bozeman",
+        "Butte",
+        "Kalispell",
+        "Havre",
+        "Miles City",
+        "Livingston",
+        "Whitefish"
+      ]
+    },
+    {
+      "state": "Nebraska",
+      "senators": [
+        "Deb Fischer",
+        "Pete Ricketts"
+      ],
+      "capital": "Lincoln",
+      "governor": "Jim Pillen",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Omaha",
+        "Bellevue",
+        "Grand Island",
+        "Kearney",
+        "Fremont",
+        "Hastings",
+        "Norfolk",
+        "North Platte",
+        "Papillion",
+        "Scottsbluff"
+      ]
+    },
+    {
+      "state": "Nevada",
+      "senators": [
+        "Catherine Cortez Masto",
+        "Jacky Rosen"
+      ],
+      "capital": "Carson City",
+      "governor": "Joe Lombardo",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Las Vegas",
+        "Reno",
+        "Henderson",
+        "Sparks",
+        "Elko",
+        "North Las Vegas",
+        "Mesquite",
+        "Boulder City",
+        "Fallon",
+        "Winnemucca"
+      ]
+    },
+    {
+      "state": "New Hampshire",
+      "senators": [
+        "Jeanne Shaheen",
+        "Maggie Hassan"
+      ],
+      "capital": "Concord",
+      "governor": "Kelly Ayotte",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Manchester",
+        "Nashua",
+        "Portsmouth",
+        "Dover",
+        "Rochester",
+        "Keene",
+        "Laconia",
+        "Salem",
+        "Derry",
+        "Hanover"
+      ]
+    },
+    {
+      "state": "New Jersey",
+      "senators": [
+        "Cory A. Booker",
+        "Andy Kim"
+      ],
+      "capital": "Trenton",
+      "governor": "Mikie Sherrill",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Newark",
+        "Jersey City",
+        "Paterson",
+        "Elizabeth",
+        "Edison",
+        "Woodbridge",
+        "Toms River",
+        "Clifton",
+        "Hoboken",
+        "Princeton"
+      ]
+    },
+    {
+      "state": "New Mexico",
+      "senators": [
+        "Martin Heinrich",
+        "Ben Ray Luján"
+      ],
+      "capital": "Santa Fe",
+      "governor": "Michelle Lujan Grisham",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Albuquerque",
+        "Las Cruces",
+        "Rio Rancho",
+        "Roswell",
+        "Farmington",
+        "Clovis",
+        "Hobbs",
+        "Alamogordo",
+        "Carlsbad",
+        "Gallup"
+      ]
+    },
+    {
+      "state": "New York",
+      "senators": [
+        "Kirsten E. Gillibrand",
+        "Charles E. Schumer"
+      ],
+      "capital": "Albany",
+      "governor": "Kathy Hochul",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "New York City",
+        "Buffalo",
+        "Rochester",
+        "Syracuse",
+        "Yonkers",
+        "Ithaca",
+        "Schenectady",
+        "Utica",
+        "Binghamton",
+        "White Plains"
+      ]
+    },
+    {
+      "state": "North Carolina",
+      "senators": [
+        "Ted Budd",
+        "Thom Tillis"
+      ],
+      "capital": "Raleigh",
+      "governor": "Josh Stein",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Charlotte",
+        "Greensboro",
+        "Durham",
+        "Winston-Salem",
+        "Fayetteville",
+        "Cary",
+        "Wilmington",
+        "Asheville",
+        "High Point",
+        "Concord"
+      ]
+    },
+    {
+      "state": "North Dakota",
+      "senators": [
+        "John Hoeven",
+        "Kevin Cramer"
+      ],
+      "capital": "Bismarck",
+      "governor": "Kelly Armstrong",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Fargo",
+        "Grand Forks",
+        "Minot",
+        "Williston",
+        "Dickinson",
+        "Jamestown",
+        "Mandan",
+        "Wahpeton",
+        "Devils Lake",
+        "Valley City"
+      ]
+    },
+    {
+      "state": "Ohio",
+      "senators": [
+        "Bernie Moreno",
+        "Jon Husted"
+      ],
+      "capital": "Columbus",
+      "governor": "Mike DeWine",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Cleveland",
+        "Cincinnati",
+        "Toledo",
+        "Akron",
+        "Dayton",
+        "Youngstown",
+        "Canton",
+        "Parma",
+        "Lorain",
+        "Springfield"
+      ]
+    },
+    {
+      "state": "Oklahoma",
+      "senators": [
+        "James Lankford",
+        "Markwayne Mullin"
+      ],
+      "capital": "Oklahoma City",
+      "governor": "Kevin Stitt",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Tulsa",
+        "Norman",
+        "Broken Arrow",
+        "Lawton",
+        "Edmond",
+        "Moore",
+        "Stillwater",
+        "Enid",
+        "Muskogee",
+        "Shawnee"
+      ]
+    },
+    {
+      "state": "Oregon",
+      "senators": [
+        "Jeff Merkley",
+        "Ron Wyden"
+      ],
+      "capital": "Salem",
+      "governor": "Tina Kotek",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Portland",
+        "Eugene",
+        "Gresham",
+        "Hillsboro",
+        "Beaverton",
+        "Bend",
+        "Medford",
+        "Corvallis",
+        "Springfield",
+        "Ashland"
+      ]
+    },
+    {
+      "state": "Pennsylvania",
+      "senators": [
+        "John Fetterman",
+        "David H. McCormick"
+      ],
+      "capital": "Harrisburg",
+      "governor": "Josh Shapiro",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Philadelphia",
+        "Pittsburgh",
+        "Allentown",
+        "Erie",
+        "Reading",
+        "Scranton",
+        "Bethlehem",
+        "Lancaster",
+        "State College",
+        "York"
+      ]
+    },
+    {
+      "state": "Rhode Island",
+      "senators": [
+        "Jack Reed",
+        "Sheldon Whitehouse"
+      ],
+      "capital": "Providence",
+      "governor": "Dan McKee",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Warwick",
+        "Cranston",
+        "Pawtucket",
+        "East Providence",
+        "Woonsocket",
+        "Newport",
+        "Bristol",
+        "Smithfield",
+        "North Kingstown",
+        "Westerly"
+      ]
+    },
+    {
+      "state": "South Carolina",
+      "senators": [
+        "Lindsey Graham",
+        "Tim Scott"
+      ],
+      "capital": "Columbia",
+      "governor": "Henry McMaster",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Charleston",
+        "Greenville",
+        "Myrtle Beach",
+        "Spartanburg",
+        "Rock Hill",
+        "Florence",
+        "Hilton Head Island",
+        "Aiken",
+        "Sumter",
+        "Beaufort"
+      ]
+    },
+    {
+      "state": "South Dakota",
+      "senators": [
+        "Mike Rounds",
+        "John Thune"
+      ],
+      "capital": "Pierre",
+      "governor": "Larry Rhoden",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Sioux Falls",
+        "Rapid City",
+        "Aberdeen",
+        "Brookings",
+        "Watertown",
+        "Mitchell",
+        "Yankton",
+        "Spearfish",
+        "Vermillion",
+        "Huron"
+      ]
+    },
+    {
+      "state": "Tennessee",
+      "senators": [
+        "Marsha Blackburn",
+        "Bill Hagerty"
+      ],
+      "capital": "Nashville",
+      "governor": "Bill Lee",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Memphis",
+        "Knoxville",
+        "Chattanooga",
+        "Clarksville",
+        "Murfreesboro",
+        "Franklin",
+        "Jackson",
+        "Johnson City",
+        "Bartlett",
+        "Kingsport"
+      ]
+    },
+    {
+      "state": "Texas",
+      "senators": [
+        "John Cornyn",
+        "Ted Cruz"
+      ],
+      "capital": "Austin",
+      "governor": "Greg Abbott",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Houston",
+        "Dallas",
+        "San Antonio",
+        "Fort Worth",
+        "El Paso",
+        "Arlington",
+        "Plano",
+        "Corpus Christi",
+        "Lubbock",
+        "Irving"
+      ]
+    },
+    {
+      "state": "Utah",
+      "senators": [
+        "John R. Curtis",
+        "Mike Lee"
+      ],
+      "capital": "Salt Lake City",
+      "governor": "Spencer Cox",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Provo",
+        "Ogden",
+        "West Valley City",
+        "Sandy",
+        "Orem",
+        "St. George",
+        "Layton",
+        "Logan",
+        "Lehi",
+        "Draper"
+      ]
+    },
+    {
+      "state": "Vermont",
+      "senators": [
+        "Bernard Sanders",
+        "Peter Welch"
+      ],
+      "capital": "Montpelier",
+      "governor": "Phil Scott",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Burlington",
+        "South Burlington",
+        "Rutland",
+        "Barre",
+        "St. Albans",
+        "Brattleboro",
+        "Bennington",
+        "Middlebury",
+        "Essex Junction",
+        "Newport"
+      ]
+    },
+    {
+      "state": "Virginia",
+      "senators": [
+        "Tim Kaine",
+        "Mark R. Warner"
+      ],
+      "capital": "Richmond",
+      "governor": "Abigail Spanberger",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Virginia Beach",
+        "Norfolk",
+        "Chesapeake",
+        "Arlington",
+        "Alexandria",
+        "Newport News",
+        "Roanoke",
+        "Hampton",
+        "Fairfax",
+        "Charlottesville"
+      ]
+    },
+    {
+      "state": "Washington",
+      "senators": [
+        "Maria Cantwell",
+        "Patty Murray"
+      ],
+      "capital": "Olympia",
+      "governor": "Bob Ferguson",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Seattle",
+        "Spokane",
+        "Tacoma",
+        "Vancouver",
+        "Bellevue",
+        "Everett",
+        "Kent",
+        "Bellingham",
+        "Yakima",
+        "Redmond"
+      ]
+    },
+    {
+      "state": "West Virginia",
+      "senators": [
+        "Shelley Moore Capito",
+        "James C. Justice"
+      ],
+      "capital": "Charleston",
+      "governor": "Patrick Morrisey",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Huntington",
+        "Morgantown",
+        "Parkersburg",
+        "Wheeling",
+        "Martinsburg",
+        "Beckley",
+        "Fairmont",
+        "Weirton",
+        "Bluefield",
+        "Cla rksburg"
+      ]
+    },
+    {
+      "state": "Wisconsin",
+      "senators": [
+        "Tammy Baldwin",
+        "Ron Johnson"
+      ],
+      "capital": "Madison",
+      "governor": "Tony Evers",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Milwaukee",
+        "Green Bay",
+        "Kenosha",
+        "Racine",
+        "Appleton",
+        "Eau Claire",
+        "La Crosse",
+        "Wausau",
+        "Oshkosh",
+        "Sheboygan"
+      ]
+    },
+    {
+      "state": "Wyoming",
+      "senators": [
+        "John Barrasso",
+        "Cynthia M. Lummis"
+      ],
+      "capital": "Cheyenne",
+      "governor": "Mark Gordon",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Casper",
+        "Laramie",
+        "Gillette",
+        "Rock Springs",
+        "Sheridan",
+        "Jackson",
+        "Green River",
+        "Evanston",
+        "Riverton",
+        "Cody"
+      ]
+    },
+    {
+      "state": "American Samoa",
+      "senators": [
+        "has no senators"
+      ],
+      "capital": "Pago Pago",
+      "governor": "Pula’ali’I Nikolao Pula",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Tafuna",
+        "Leone",
+        "Aua",
+        "Nu'uuli",
+        "Faga'alu",
+        "Vailoatai",
+        "Faleasao",
+        "Ofu",
+        "Ta'u",
+        "Malaeimi"
+      ]
+    },
+    {
+      "state": "Guam",
+      "senators": [
+        "has no senators"
+      ],
+      "capital": "Hagåtña",
+      "governor": "Lou Leon Guerrero",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Dededo",
+        "Tamuning",
+        "Yigo",
+        "Mangilao",
+        "Agat",
+        "Barrigada",
+        "Inarajan",
+        "Santa Rita",
+        "Talofofo",
+        "Tumon"
+      ]
+    },
+    {
+      "state": "Northern Mariana Islands",
+      "senators": [
+        "has no senators"
+      ],
+      "capital": "Saipan",
+      "governor": "David Apatang",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Tinian",
+        "Rota",
+        "San Jose",
+        "Songsong",
+        "Sinapalo",
+        "Kagman",
+        "Susupe",
+        "Chalan Kanoa",
+        "Tanapag",
+        "Koblerville"
+      ]
+    },
+    {
+      "state": "Puerto Rico",
+      "senators": [
+        "has no senators"
+      ],
+      "capital": "San Juan",
+      "governor": "Jenniffer González-Colón",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Ponce",
+        "Mayagüez",
+        "Bayamón",
+        "Caguas",
+        "Arecibo",
+        "Guaynabo",
+        "Carolina",
+        "Humacao",
+        "Fajardo",
+        "Aguadilla"
+      ]
+    },
+    {
+      "state": "Virgin Islands",
+      "senators": [
+        "has no senators"
+      ],
+      "capital": "Charlotte Amalie",
+      "governor": "Albert Bryan",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Christiansted",
+        "Frederiksted",
+        "Cruz Bay",
+        "Coral Bay",
+        "Red Hook",
+        "Anna's Retreat",
+        "Kingshill",
+        "Tutu",
+        "Estate Thomas",
+        "Crown Mountain"
+      ]
+    },
+    {
+      "state": "Washington D.C.",
+      "senators": [
+        "has no senators"
+      ],
+      "capital": "has no capital",
+      "governor": "has no governor",
+      "wrongSenators": [
+        "Avery Quillford",
+        "Rowan Aldercrest",
+        "Selena Marlowe",
+        "Tristan Holloway",
+        "Darius Kensington",
+        "Nadia Fairmont",
+        "Julian Westbrook",
+        "Priya Langthorne",
+        "Marcus Everridge",
+        "Tessa Caldwell"
+      ],
+      "wrongGovernors": [
+        "Corinne Briarstone",
+        "Holden Vancewood",
+        "Marisol Dunhaven",
+        "Elliott Greystone",
+        "Keira Ashford",
+        "Devon Kingswell",
+        "Leona Hartwick",
+        "Mateo Silverlain",
+        "Sienna Brackford",
+        "Grant Alderwyn"
+      ],
+      "wrongCapitals": [
+        "Georgetown",
+        "Capitol Hill",
+        "Dupont Circle",
+        "Foggy Bottom",
+        "Adams Morgan",
+        "Navy Yard",
+        "Shaw",
+        "Columbia Heights",
+        "NoMa",
+        "Anacostia"
+      ]
+    }
+  ]
+}

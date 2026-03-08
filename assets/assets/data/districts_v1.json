@@ -1,0 +1,2657 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "generatedAt": "2026-03-06T01:38:27+00:00",
+    "source": {
+      "note": "District scaffold for offline representative lookup. Fill names via UpdatesPage."
+    }
+  },
+  "districts": [
+    {
+      "state": "Alabama",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Alabama",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Alabama",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Alabama",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Alabama",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Alabama",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Alabama",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Alaska",
+      "district": "AL",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Arizona",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Arizona",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Arizona",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Arizona",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Arizona",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Arizona",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Arizona",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Arizona",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Arizona",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Arkansas",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Arkansas",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Arkansas",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Arkansas",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "10",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "11",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "12",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "13",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "14",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "15",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "16",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "17",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "18",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "19",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "20",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "21",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "22",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "23",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "24",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "25",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "26",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "27",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "28",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "29",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "30",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "31",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "32",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "33",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "34",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "35",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "36",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "37",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "38",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "39",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "40",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "41",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "42",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "43",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "44",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "45",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "46",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "47",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "48",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "49",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "50",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "51",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "California",
+      "district": "52",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Colorado",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Colorado",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Colorado",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Colorado",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Colorado",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Colorado",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Colorado",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Colorado",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Connecticut",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Connecticut",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Connecticut",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Connecticut",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Connecticut",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Delaware",
+      "district": "AL",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "10",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "11",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "12",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "13",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "14",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "15",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "16",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "17",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "18",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "19",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "20",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "21",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "22",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "23",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "24",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "25",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "26",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "27",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Florida",
+      "district": "28",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "10",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "11",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "12",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "13",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Georgia",
+      "district": "14",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Hawaii",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Hawaii",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Idaho",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Idaho",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "10",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "11",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "12",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "13",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "14",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "15",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "16",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Illinois",
+      "district": "17",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Indiana",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Indiana",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Indiana",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Indiana",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Indiana",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Indiana",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Indiana",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Indiana",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Indiana",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Iowa",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Iowa",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Iowa",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Iowa",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Kansas",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Kansas",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Kansas",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Kansas",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Kentucky",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Kentucky",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Kentucky",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Kentucky",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Kentucky",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Kentucky",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Louisiana",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Louisiana",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Louisiana",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Louisiana",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Louisiana",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Louisiana",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Maine",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Maine",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Maryland",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Maryland",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Maryland",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Maryland",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Maryland",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Maryland",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Maryland",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Maryland",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Massachusetts",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Massachusetts",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Massachusetts",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Massachusetts",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Massachusetts",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Massachusetts",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Massachusetts",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Massachusetts",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Massachusetts",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Michigan",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Michigan",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Michigan",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Michigan",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Michigan",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Michigan",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Michigan",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Michigan",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Michigan",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Michigan",
+      "district": "10",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Michigan",
+      "district": "11",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Michigan",
+      "district": "12",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Michigan",
+      "district": "13",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Minnesota",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Minnesota",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Minnesota",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Minnesota",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Minnesota",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Minnesota",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Minnesota",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Minnesota",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Mississippi",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Mississippi",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Mississippi",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Mississippi",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Missouri",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Missouri",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Missouri",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Missouri",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Missouri",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Missouri",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Missouri",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Missouri",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Montana",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Montana",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Nebraska",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Nebraska",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Nebraska",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Nevada",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Nevada",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Nevada",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Nevada",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Hampshire",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Hampshire",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Jersey",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Jersey",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Jersey",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Jersey",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Jersey",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Jersey",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Jersey",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Jersey",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Jersey",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Jersey",
+      "district": "10",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Jersey",
+      "district": "11",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Jersey",
+      "district": "12",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Mexico",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Mexico",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New Mexico",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "10",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "11",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "12",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "13",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "14",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "15",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "16",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "17",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "18",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "19",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "20",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "21",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "22",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "23",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "24",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "25",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "New York",
+      "district": "26",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "10",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "11",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "12",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "13",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Carolina",
+      "district": "14",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "North Dakota",
+      "district": "AL",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "10",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "11",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "12",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "13",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "14",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Ohio",
+      "district": "15",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Oklahoma",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Oklahoma",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Oklahoma",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Oklahoma",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Oklahoma",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Oregon",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Oregon",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Oregon",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Oregon",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Oregon",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Oregon",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "10",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "11",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "12",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "13",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "14",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "15",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "16",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Pennsylvania",
+      "district": "17",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Rhode Island",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Rhode Island",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "South Carolina",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "South Carolina",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "South Carolina",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "South Carolina",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "South Carolina",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "South Carolina",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "South Carolina",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "South Dakota",
+      "district": "AL",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Tennessee",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Tennessee",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Tennessee",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Tennessee",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Tennessee",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Tennessee",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Tennessee",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Tennessee",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Tennessee",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "10",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "11",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "12",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "13",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "14",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "15",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "16",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "17",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "18",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "19",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "20",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "21",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "22",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "23",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "24",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "25",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "26",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "27",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "28",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "29",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "30",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "31",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "32",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "33",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "34",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "35",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "36",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "37",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Texas",
+      "district": "38",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Utah",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Utah",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Utah",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Utah",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Vermont",
+      "district": "AL",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Virginia",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Virginia",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Virginia",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Virginia",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Virginia",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Virginia",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Virginia",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Virginia",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Virginia",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Virginia",
+      "district": "10",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Virginia",
+      "district": "11",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Washington",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Washington",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Washington",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Washington",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Washington",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Washington",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Washington",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Washington",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Washington",
+      "district": "9",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Washington",
+      "district": "10",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "West Virginia",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "West Virginia",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Wisconsin",
+      "district": "1",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Wisconsin",
+      "district": "2",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Wisconsin",
+      "district": "3",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Wisconsin",
+      "district": "4",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Wisconsin",
+      "district": "5",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Wisconsin",
+      "district": "6",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Wisconsin",
+      "district": "7",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Wisconsin",
+      "district": "8",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Wyoming",
+      "district": "AL",
+      "role": "Representative",
+      "name": ""
+    },
+    {
+      "state": "Washington D.C.",
+      "district": "AL",
+      "role": "Delegate",
+      "name": ""
+    },
+    {
+      "state": "American Samoa",
+      "district": "AL",
+      "role": "Delegate",
+      "name": ""
+    },
+    {
+      "state": "Guam",
+      "district": "AL",
+      "role": "Delegate",
+      "name": ""
+    },
+    {
+      "state": "Northern Mariana Islands",
+      "district": "AL",
+      "role": "Delegate",
+      "name": ""
+    },
+    {
+      "state": "Puerto Rico",
+      "district": "AL",
+      "role": "Resident Commissioner",
+      "name": ""
+    },
+    {
+      "state": "Virgin Islands",
+      "district": "AL",
+      "role": "Delegate",
+      "name": ""
+    }
+  ]
+}

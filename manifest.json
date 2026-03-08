@@ -1,0 +1,25 @@
+{
+  "id": "/citizenship2026/",
+  "name": "Citizenship Test 2026",
+  "short_name": "Citizenship Test",
+  "description": "WebApp to study and practice for the U.S. citizenship test 2026.",
+  "start_url": "/citizenship2026/",
+  "scope": "/citizenship2026/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
